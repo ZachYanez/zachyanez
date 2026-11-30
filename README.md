@@ -2,7 +2,7 @@
 
 Mobile and full-stack developer in Austin building modern apps with **React Native**, **TypeScript**, **Node.js**, and **AI**.
 
-I care a lot about products that feel sharp, useful, and easy to use. I design and build **consumer AI tech**.
+I care a lot about products that feel sharp, useful, and easy to use. Most of my work lives at the intersection of **mobile**, **design**, and cutting-edge AI experiences for consumers.
 
 [Portfolio](https://zachyanez.com) • [LinkedIn](https://linkedin.com/in/zachyanez) • [GitHub](https://github.com/zachyanez) • [X / Twitter](https://x.com/zachyanez) • [Email](mailto:zachyanez@gmail.com)
 
