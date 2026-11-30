@@ -21,6 +21,24 @@ I care a lot about products that feel sharp, useful, and easy to use. Most of my
 
 A selection of apps I’ve built across mobile, AI, and full-stack product systems. Most are pre-production builds focused on product exploration, UX, and architecture.
 
+### [DocTalk](https://apps.apple.com/us/app/doctalk-lab-results-explained/id6744082987)
+
+An AI health app that explains lab results in plain language, answers follow-up questions with sources, and turns appointment recordings into visit notes.
+
+**Stack:** React Native, Expo, TypeScript, Node.js, Express, MongoDB, Firebase Storage
+
+### [Recette](https://apps.apple.com/us/app/recette-recipe-meal-planner/id6757450306)
+
+A personal cookbook that turns cooking videos, recipe links, and photos of handwritten cards into step-by-step recipes you can use to plan meals and build grocery lists.
+
+**Stack:** React Native, Expo, TypeScript, MobX, Express, Supabase, PostgreSQL
+
+### [FlockYou](https://apps.apple.com/us/app/flockyou-avoid-flock-alpr/id6796523145)
+
+A mobile map of publicly reported license plate readers. Drivers can check the source of a report, compare routes, and get alerts near reported cameras.
+
+**Stack:** React Native, Expo, TypeScript, MapLibre, Node.js, PostGIS
+
 ### FrizzCheck
 
 A weather-driven mobile app that helps users anticipate how humidity and forecast conditions may affect their hair so they can make faster styling decisions.
