@@ -8,6 +8,20 @@ I care a lot about products that feel sharp, useful, and easy to use. Most of my
 
 ---
 
+## Apps on the App Store
+
+[**Browse all my apps on the App Store · ZY MGMT CO ↗**](https://apps.apple.com/us/developer/zy-mgmt-co/id1570678689)
+
+| App | About |
+| :---: | --- |
+| [<img src="assets/apps/etude-lessons.jpg" width="72" height="72" alt="Etude Lessons on the App Store">](https://apps.apple.com/us/app/etude-lessons/id6811275050) | **[Etude Lessons](https://apps.apple.com/us/app/etude-lessons/id6811275050)**<br>A studio manager for independent music teachers. Plan private lessons and group classes, keep lesson notes with each student, and turn teaching records into family invoices.<br><sub>React Native, Expo, TypeScript, Fastify, PostgreSQL</sub> |
+| [<img src="assets/apps/flockyou.jpg" width="72" height="72" alt="FlockYou on the App Store">](https://apps.apple.com/us/app/flockyou-avoid-flock-alpr/id6796523145) | **[FlockYou](https://apps.apple.com/us/app/flockyou-avoid-flock-alpr/id6796523145)**<br>A map of publicly reported license plate readers. Drivers can inspect the source of a camera report and compare how many reported cameras fall along different routes.<br><sub>React Native, Expo, TypeScript, MapLibre, Node.js, PostGIS</sub> |
+| [<img src="assets/apps/recette.jpg" width="72" height="72" alt="Recette on the App Store">](https://apps.apple.com/us/app/recette-recipe-meal-planner/id6757450306) | **[Recette](https://apps.apple.com/us/app/recette-recipe-meal-planner/id6757450306)**<br>A personal cookbook that turns cooking videos, recipe links, and photos of handwritten cards into step-by-step recipes, meal plans, and grocery lists.<br><sub>React Native, Expo, TypeScript, MobX, Express, Supabase, PostgreSQL</sub> |
+| [<img src="assets/apps/doctalk.jpg" width="72" height="72" alt="DocTalk on the App Store">](https://apps.apple.com/us/app/doctalk-lab-results-explained/id6744082987) | **[DocTalk](https://apps.apple.com/us/app/doctalk-lab-results-explained/id6744082987)**<br>A health app that explains lab results in plain language, answers follow-up questions with sources, and turns appointment recordings into visit notes.<br><sub>React Native, Expo, TypeScript, Node.js, Express, MongoDB, Firebase Storage</sub> |
+| [<img src="assets/apps/frizzcheck.jpg" width="72" height="72" alt="FrizzCheck on the App Store">](https://apps.apple.com/us/app/frizzcheck-the-cute-hair-app/id1584417329) | **[FrizzCheck](https://apps.apple.com/us/app/frizzcheck-the-cute-hair-app/id1584417329)**<br>A hair forecast that combines local humidity and wind with your hair type and texture to help you decide how to style it for the day.<br><sub>React Native, Expo, React Navigation, React Native Paper, Axios, OpenWeather</sub> |
+
+---
+
 ## What I build
 
 * Mobile apps with polished UX and production-ready architecture
@@ -17,33 +31,7 @@ I care a lot about products that feel sharp, useful, and easy to use. Most of my
 
 ---
 
-## Featured work
-
-A selection of apps I’ve built across mobile, AI, and full-stack product systems. Most are pre-production builds focused on product exploration, UX, and architecture.
-
-### [DocTalk](https://apps.apple.com/us/app/doctalk-lab-results-explained/id6744082987)
-
-An AI health app that explains lab results in plain language, answers follow-up questions with sources, and turns appointment recordings into visit notes.
-
-**Stack:** React Native, Expo, TypeScript, Node.js, Express, MongoDB, Firebase Storage
-
-### [Recette](https://apps.apple.com/us/app/recette-recipe-meal-planner/id6757450306)
-
-A personal cookbook that turns cooking videos, recipe links, and photos of handwritten cards into step-by-step recipes you can use to plan meals and build grocery lists.
-
-**Stack:** React Native, Expo, TypeScript, MobX, Express, Supabase, PostgreSQL
-
-### [FlockYou](https://apps.apple.com/us/app/flockyou-avoid-flock-alpr/id6796523145)
-
-A mobile map of publicly reported license plate readers. Drivers can check the source of a report, compare routes, and get alerts near reported cameras.
-
-**Stack:** React Native, Expo, TypeScript, MapLibre, Node.js, PostGIS
-
-### FrizzCheck
-
-A weather-driven mobile app that helps users anticipate how humidity and forecast conditions may affect their hair so they can make faster styling decisions.
-
-**Stack:** React Native, Expo, React Navigation, React Native Paper, Axios, OpenWeather API
+## More projects
 
 ### SayHey
 
