@@ -103,17 +103,42 @@ A private-security mobile experience for client onboarding, verification, and da
 
 ## Tech I use
 
+**AI coding tools**
+
+![Codex](https://img.shields.io/badge/Codex-27272A)
+![Claude](https://img.shields.io/badge/Claude-9A4F38?logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-252525?logo=cursor&logoColor=white)
+
+**Mobile & web**
+
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-181818?logo=nextdotjs&logoColor=white)
+
+**Backend & data**
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-242424?logo=fastify&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-416A90?logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-20694F?logo=supabase&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?logo=googlecloud&logoColor=white)
+
+**Product integrations**
+
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-176454)
+![RevenueCat](https://img.shields.io/badge/RevenueCat-AE374B?logo=revenuecat&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?logo=stripe&logoColor=white)
+
+**Build & deployment**
+
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![EAS Build](https://img.shields.io/badge/EAS%20Build-17263F?logo=expo&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-181818?logo=vercel&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?logo=googlecloud&logoColor=white)
 
 ---
 
